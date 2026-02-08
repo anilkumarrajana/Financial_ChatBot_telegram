@@ -1,0 +1,13 @@
+7941033979:AAFTqs8HztzLj4P0tXukcP1XlTZRKTRVfi4
+
+To get a Telegram Bot API token, follow these steps:
+
+1. **Open Telegram**: Launch the Telegram app on your device.
+2. **Search for BotFather**: In the search bar, type `@BotFather` and select the verified account.
+3. **Start a Chat**: Send the `/start` command to BotFather to begin.
+4. **Create a New Bot**: Use the `/newbot` command. BotFather will ask for:
+   - A name for your bot (e.g., "MyFinanceBot").
+   - A unique username ending with "bot" (e.g., "MyFinanceTrackerBot").
+5. **Receive Your Token**: Once the bot is created, BotFather will provide you with an API token. This token is essential for connecting your bot to Telegram.
+
+Make sure to keep your token secure and avoid sharing it publicly. If you accidentally expose it, you can regenerate a new token using BotFather's `/revoke` command. Let me know if you need help setting up your bot!
